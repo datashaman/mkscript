@@ -2,7 +2,7 @@
 
 Compile a one-off task description into a single, self-contained, runnable script — using AI.
 
-> **Status:** early release (0.0.1). Everything described below is implemented,
+> **Status:** early release. Everything described below is implemented,
 > but expect the interface to change before 1.0.
 
 ## Install
